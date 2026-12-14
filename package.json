@@ -25,24 +25,22 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",
-    "@11ty/eleventy-img": "^5.0.0",
+    "@11ty/eleventy-img": "7.1.1",
     "@11ty/eleventy-navigation": "^0.3.5",
     "@11ty/eleventy-plugin-rss": "^2.0.2",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
-    "@fullhuman/postcss-purgecss": "^6.0.0",
+    "@fullhuman/postcss-purgecss": "9.1.0",
     "cross-env": "^7.0.3",
     "html-minifier-terser": "^7.2.0",
     "luxon": "^3.5.0",
     "postcss": "^8.4.49",
-    "zod": "^3.23.8",
-    "zod-validation-error": "^3.3.1"
+    "zod": "4.6.7",
+    "zod-validation-error": "5.0.1"
   },
   "dependencies": {
     "@11ty/font-awesome": "^1.0.0",
     "@zachleat/heading-anchors": "^1.0.1",
-    "clean-css": "^5.3.3",
-    "eleventy-plugin-purgecss": "^0.5.0",
-    "purgecss-from-html": "^6.0.0"
+    "clean-css": "^5.3.3"
   },
   "packageManager": "npm@11.14.0"
 }
