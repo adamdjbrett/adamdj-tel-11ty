@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const siteDir = path.join(process.cwd(), "_site");
-const siteOrigin = "https://www.adamdj.tel";
+const siteOrigin = "https://adamdj.tel";
 const minTitleLength = 40;
 const minDescriptionLength = 120;
 const maxDescriptionLength = 200;

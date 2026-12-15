@@ -1,7 +1,7 @@
 export default {
 	title: "Adam DJ Brett Academic Profile and Social Links",
 	siteName: "ADAM DJ BRETT",
-	url: "https://www.adamdj.tel",
+	url: "https://adamdj.tel",
 	language: "en",
 	locale: "en-US",
 	description: "Adam DJ Brett is a religion scholar, educator, web developer, and public humanities collaborator whose work connects religion, politics, Indigenous studies, digital humanities, and culture.",
@@ -91,7 +91,7 @@ export default {
               {
                 icon: "fa-solid fa-address-card",
                 description: "vCard",
-                link: "https://www.adamdj.tel/vcard.vcf"
+                link: "https://adamdj.tel/vcard.vcf"
               }
     ]
 

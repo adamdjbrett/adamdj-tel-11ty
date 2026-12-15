@@ -136,7 +136,7 @@ eleventyConfig.addTransform('purge-and-inline-css', async (content, outputPath) 
 			language: "en",
 			title: "Adam DJ Brett",
 			subtitle: "I am the grant and event coordinator on the Doctrine of Discovery Project. My PhD is Religion from Syracuse University where I specialized in U.S. religion and the impact of Protestant fundamentalism on religion, politics, and culture.",
-			base: "https://www.adamdj.tel",
+			base: "https://adamdj.tel",
 			author: {
 				name: "Adam DJ Brett"
 			}
